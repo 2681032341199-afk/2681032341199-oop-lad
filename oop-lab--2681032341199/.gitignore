@@ -1,0 +1,14 @@
+# ไฟล์คอมไพล์
+*.class
+out/
+target/
+build/
+# ไฟล์ของ IntelliJ IDEA
+.idea/
+*.iml
+# ไฟล์ของระบบปฏิบัติการ
+.DS_Store
+Thumbs.db
+# ไฟล์ลับและข้อมูลเฉพาะเครื่อง
+.env
+*.log
